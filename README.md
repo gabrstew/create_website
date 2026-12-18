@@ -19,6 +19,16 @@ The template includes the following structure:
 
 ---
 
+## Run the template locally
+
+Open `index.html` directly in a browser, or serve the directory:
+
+```bash
+python -m http.server 8000
+```
+
+Visit `http://localhost:8000`.
+
 ## 🚀 Getting Started
 
 ### 1. **Clone or Download This Repository**  
